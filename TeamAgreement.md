@@ -6,7 +6,7 @@ _Note this repository is public. If there is information you prefer not to write
 
 ## Team Name
 
-_Choose a name for your team and write it here._
+
 
 ## Collaborative Climate
 
@@ -14,16 +14,64 @@ A collaborative climate engenders balanced communication within the team, thorou
 
 Discuss a previous team experience you've had in which the team cultivated a strong collaborative climate. What behaviors contributed to creating this type of team climate? What behaviors are important to your capstone team for building a collaborative climate?
 
-_Write a paragraph here that captures your collective understanding of how you will create a collaborative climate._
+Show up at Meetings, Be respectful/ communicative about other peoples code, Readable and clear code, Look at bigger picture.
 
 ## Individual strengths
 
 Discuss your prior experiences as relevant to the CS capstone in general and your project in particular.
 Capture your understandings here:
 * _Team Member 1: ..._
+SEAN
+- Likes programming
+- Modular code (Loves Object Oriented Code)
+- Small classes
+- Needs help with developer tools
+- Python
+   - AI
+- C++
+- Java Script
+- Whiteboard work before code
+- Detail Oriented
 * _Team Member 2: ..._
+SAGE LEVIN
+- JAVA
+- PYTHON
+- C++
+- C#
+- Organizing
 * _Team Member 3: ..._
+Mikaela Slade
+- Python
+- C++
+- GIS
+- Big Picture / Idea Person
+- Strategic Planning
+- Good with people
+- Geology
+- Economics 
+- Team Leader
 * _Team Member 4: ..._
+Kai Mcconnell
+- C++
+- Java
+- Javascript
+- VUE
+- Python
+- Data Mining stuff
+- C#
+- SML
+- Github
+- Terminal
+- Team Leadership
+- Over thinking stuff
+- Pyplot
+- Computer Graphics (A smidge)
+- Unity
+- Communication
+- Loves programming
+- Netbeans
+- Spyder
+- Web Scraping
 * _Team Member 5: ..._
 
 ## Individual goals
@@ -31,8 +79,19 @@ Capture your understandings here:
 What do you each hope to learn or gain from the CS capstone? What would make you proud of your individual contributions?
 Capture your understandings here:
 * _Team Member 1: ..._
+SEAN
+- Big project
+- Learning GIS
+- Team Programming
+- 
 * _Team Member 2: ..._
+Mikaela
+- Real world Impact
 * _Team Member 3: ..._
+SAGE
+- Learning GIS
+- Experience real world projects
+- Team stuff
 * _Team Member 4: ..._
 * _Team Member 5: ..._
 
@@ -40,13 +99,13 @@ Capture your understandings here:
 
 Discuss your collective learning goals for the capstone project. What do you want to gain from the experience? What would make you proud of your work as a team?
 
-_Write 2-3 sentences here that capture your shared agreement._
+Learning GIS Data, Real world Project, Team programming, Working a Client, 
 
 ## Team Coordination
 
 Discuss any preferences for when you like to work, the technologies you might use to coordinate between meetings, your expectations for responsiveness, and any constraints that might limit when you are available. Consider potential roles you might need to coordinate your work during meetings or between meetings (scribe, contrarian, discussion facilitator, project coordinator, client contact, version control expert, etc.) 
 
-_Capture your thoughts here._
+Pair Programming, Agile, Source Tree, One IDE for all, 
 
 ## Idiosyncracies
 Have each team member finish the following prompts:
