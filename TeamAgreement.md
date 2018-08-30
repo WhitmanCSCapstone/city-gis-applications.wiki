@@ -6,7 +6,7 @@ _Note this repository is public. If there is information you prefer not to write
 
 ## Team Name
 
-
+City Tigers
 
 ## Collaborative Climate
 
@@ -93,23 +93,40 @@ SAGE
 - Experience real world projects
 - Team stuff
 * _Team Member 4: ..._
+Kai
+- Learn GIS
+- Improve team skills in real world enviroment
+- Create cool product that can be shown to the world
+- Help Walla Walla in some way.
 * _Team Member 5: ..._
 
 ## Team Goals
 
 Discuss your collective learning goals for the capstone project. What do you want to gain from the experience? What would make you proud of your work as a team?
 
-Learning GIS Data, Real world Project, Team programming, Working a Client, 
+Learning GIS Data, Real world Project, Team programming, Working with a Client, creating a useful and impactful project.
 
 ## Team Coordination
 
 Discuss any preferences for when you like to work, the technologies you might use to coordinate between meetings, your expectations for responsiveness, and any constraints that might limit when you are available. Consider potential roles you might need to coordinate your work during meetings or between meetings (scribe, contrarian, discussion facilitator, project coordinator, client contact, version control expert, etc.) 
 
-Pair Programming, Agile, Source Tree, One IDE for all, 
+Pair Programming, Agile, Source Tree, One IDE for all, Trello, GitHub, Slack.
 
 ## Idiosyncracies
 Have each team member finish the following prompts:
 * I find it annoying when other people...
 * I know something about me that can annoy others is...
 
-_Capture your thoughts here._
+Sean
+- Not readable code
+- Don't prematurely optimize
+- Can be distracting
+Kai
+- Respect other peoples code
+- Talk to much and overthink things
+Mikaela
+- Respect other people's code
+- Doesn't like rescheduling alot
+Sage
+- 
+- 
