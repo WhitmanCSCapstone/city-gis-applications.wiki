@@ -12,3 +12,5 @@ Garbage? https://www.arcgis.com/home/item.html?id=f48b05dd46f24cf8bfd366eede1b6d
 https://developer.android.com/guide/
 
 UO Interactive Map Example: https://map.uoregon.edu/
+
+Example of creating checkbox list based on layers on arcgis map.
