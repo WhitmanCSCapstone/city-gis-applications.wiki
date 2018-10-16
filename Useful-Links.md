@@ -13,4 +13,6 @@ https://developer.android.com/guide/
 
 UO Interactive Map Example: https://map.uoregon.edu/
 
+Google maps tutorials/documentation: https://developers.google.com/maps/documentation/javascript/tutorial
+
 Example of creating checkbox list based on layers on arcgis map.
